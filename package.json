@@ -1,0 +1,28 @@
+{
+  "name": "medicalso-web",
+  "version": "1.0.0",
+  "description": "MEDICALso Healthcare System - Web Interface",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "healthcare",
+    "hospital",
+    "system",
+    "medical",
+    "web",
+    "ipc",
+    "posix"
+  ],
+  "author": "Gonçalo Seco",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

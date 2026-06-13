@@ -1,0 +1,15 @@
+all: medico cliente balcao
+balcao: balcao.o
+	gcc balcao.o -o balcao
+balcao.o: balcao.c balcao.h
+	gcc balcao.c -c
+cliente: cliente.o
+	gcc cliente.o -o cliente
+cliente.o: cliente.c cliente.h
+	gcc cliente.c -c
+medico: medico.o
+	gcc medico.o -o medico
+medico.o: medico.c medico.h
+	gcc medico.c -c
+clean:
+	rm *.o
